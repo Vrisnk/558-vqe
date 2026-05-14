@@ -1,0 +1,50 @@
+[
+  {
+    "bond_length": 0.8,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_0p8000.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_0p8000.qpy"
+  },
+  {
+    "bond_length": 1.0444,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_1p0444.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_1p0444.qpy"
+  },
+  {
+    "bond_length": 1.2889,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_1p2889.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_1p2889.qpy"
+  },
+  {
+    "bond_length": 1.5333,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_1p5333.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_1p5333.qpy"
+  },
+  {
+    "bond_length": 1.7778,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_1p7778.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_1p7778.qpy"
+  },
+  {
+    "bond_length": 2.2667,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_2p2667.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_2p2667.qpy"
+  },
+  {
+    "bond_length": 2.7556,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_2p7556.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_2p7556.qpy"
+  },
+  {
+    "bond_length": 3.0,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_data/adapt_vqe_cold_r_3p0000.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_rerun_8point_cold_fastest_40iter/ansatz_qpy/adapt_vqe_cold_r_3p0000.qpy"
+  }
+]

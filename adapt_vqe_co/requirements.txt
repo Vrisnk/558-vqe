@@ -1,0 +1,12 @@
+qiskit
+qiskit-aer
+qiskit-nature
+qiskit-algorithms
+pyscf
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+tqdm
+pytest

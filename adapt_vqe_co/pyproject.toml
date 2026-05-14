@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adapt-vqe-co"
+version = "0.1.0"
+description = "Benchmark ADAPT-VQE vs fixed UCCSD VQE for CO ground-state energies."
+requires-python = ">=3.10"
+dependencies = [
+  "qiskit",
+  "qiskit-aer",
+  "qiskit-nature",
+  "qiskit-algorithms",
+  "pyscf",
+  "numpy",
+  "scipy",
+  "pandas",
+  "matplotlib",
+  "pyyaml",
+  "tqdm",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

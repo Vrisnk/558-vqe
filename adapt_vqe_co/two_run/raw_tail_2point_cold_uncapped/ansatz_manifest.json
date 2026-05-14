@@ -1,0 +1,14 @@
+[
+  {
+    "bond_length": 2.7556,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_tail_2point_cold_uncapped/ansatz_data/adapt_vqe_cold_r_2p7556.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_tail_2point_cold_uncapped/ansatz_qpy/adapt_vqe_cold_r_2p7556.qpy"
+  },
+  {
+    "bond_length": 3.0,
+    "method": "adapt_vqe_cold",
+    "metadata_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_tail_2point_cold_uncapped/ansatz_data/adapt_vqe_cold_r_3p0000.json",
+    "qpy_file": "/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw_tail_2point_cold_uncapped/ansatz_qpy/adapt_vqe_cold_r_3p0000.qpy"
+  }
+]

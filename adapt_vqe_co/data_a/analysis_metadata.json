@@ -1,0 +1,25 @@
+{
+  "bond_labels": [
+    "0.8000",
+    "1.0444",
+    "1.2889",
+    "1.5333",
+    "1.7778",
+    "2.2667",
+    "2.7556",
+    "3.0000"
+  ],
+  "chemical_accuracy_hartree": 0.0016,
+  "sources": {
+    "vqe_fixed": "results\\raw\\fixed_uccsd_vqe_results.json",
+    "vqe_exact": "results\\raw\\exact_results.json",
+    "adapt_energy": "adapt_data\\processed_rerun_8point_cold_fastest_40iter\\energy_comparison.csv",
+    "adapt_history": "adapt_data\\processed_rerun_8point_cold_fastest_40iter\\adapt_iteration_history.csv",
+    "adapt_tail_energy_override": "two_run\\processed_tail_2point_cold_uncapped\\energy_comparison.csv",
+    "adapt_tail_history_override": "two_run\\processed_tail_2point_cold_uncapped\\adapt_iteration_history.csv"
+  },
+  "adapt_tail_override_bond_labels": [
+    "2.7556",
+    "3.0000"
+  ]
+}

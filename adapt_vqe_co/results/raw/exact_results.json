@@ -1,0 +1,92 @@
+[
+  {
+    "bond_length": 0.8,
+    "method": "exact",
+    "raw_eigenvalue": -35.968448534190756,
+    "total_energy": -114.67950974128672,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 31.7506326552,
+    "energy_shift": -110.46169386229596
+  },
+  {
+    "bond_length": 1.0444444444444445,
+    "method": "exact",
+    "raw_eigenvalue": -33.03040877318786,
+    "total_energy": -119.90054222458637,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 24.319633523131913,
+    "energy_shift": -111.18976697453043
+  },
+  {
+    "bond_length": 1.288888888888889,
+    "method": "exact",
+    "raw_eigenvalue": -30.772999271865533,
+    "total_energy": -122.24776273993017,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 19.70728923426207,
+    "energy_shift": -111.1820527023267
+  },
+  {
+    "bond_length": 1.5333333333333334,
+    "method": "exact",
+    "raw_eigenvalue": -29.104126441043707,
+    "total_energy": -123.55910228565241,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 16.56554747227826,
+    "energy_shift": -111.02052331688697
+  },
+  {
+    "bond_length": 1.777777777777778,
+    "method": "exact",
+    "raw_eigenvalue": -27.862875278747616,
+    "total_energy": -124.44812350065823,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 14.28778469484,
+    "energy_shift": -110.8730329167506
+  },
+  {
+    "bond_length": 2.022222222222222,
+    "method": "exact",
+    "raw_eigenvalue": -26.928546056525114,
+    "total_energy": -125.04446590436326,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 12.560689841617585,
+    "energy_shift": -110.67660968945573
+  },
+  {
+    "bond_length": 2.2666666666666666,
+    "method": "exact",
+    "raw_eigenvalue": -26.215512331841865,
+    "total_energy": -125.78986798270685,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 11.206105643011766,
+    "energy_shift": -110.78046129387675
+  },
+  {
+    "bond_length": 2.511111111111111,
+    "method": "exact",
+    "raw_eigenvalue": -25.654953328242662,
+    "total_energy": -126.30612531372921,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 10.11524580165664,
+    "energy_shift": -110.76641778714318
+  },
+  {
+    "bond_length": 2.7555555555555555,
+    "method": "exact",
+    "raw_eigenvalue": -25.200227942996996,
+    "total_energy": -126.3857244166077,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 9.217925609574195,
+    "energy_shift": -110.40342208318489
+  },
+  {
+    "bond_length": 3.0,
+    "method": "exact",
+    "raw_eigenvalue": -24.82219107022124,
+    "total_energy": -127.11062737081247,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 8.46683537472,
+    "energy_shift": -110.75527167531123
+  }
+]

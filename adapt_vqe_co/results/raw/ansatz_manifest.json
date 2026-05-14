@@ -1,0 +1,14 @@
+[
+  {
+    "bond_length": 2.7555555555555555,
+    "method": "fixed_uccsd_vqe",
+    "metadata_file": "/mnt/c/Users/vrish/558-vqe/adapt_vqe_co/results/raw/ansatz_data/fixed_uccsd_vqe_r_2p7556.json",
+    "qpy_file": "/mnt/c/Users/vrish/558-vqe/adapt_vqe_co/results/raw/ansatz_qpy/fixed_uccsd_vqe_r_2p7556.qpy"
+  },
+  {
+    "bond_length": 3.0,
+    "method": "fixed_uccsd_vqe",
+    "metadata_file": "/mnt/c/Users/vrish/558-vqe/adapt_vqe_co/results/raw/ansatz_data/fixed_uccsd_vqe_r_3p0000.json",
+    "qpy_file": "/mnt/c/Users/vrish/558-vqe/adapt_vqe_co/results/raw/ansatz_qpy/fixed_uccsd_vqe_r_3p0000.qpy"
+  }
+]

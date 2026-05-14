@@ -1,0 +1,20 @@
+[
+  {
+    "bond_length": 2.7556,
+    "method": "exact",
+    "raw_eigenvalue": -25.20015500112014,
+    "total_energy": -126.33852220771465,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 9.21777693575265,
+    "energy_shift": -110.35614414234715
+  },
+  {
+    "bond_length": 3.0,
+    "method": "exact",
+    "raw_eigenvalue": -24.822191070221113,
+    "total_energy": -127.11062737081232,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 8.46683537472,
+    "energy_shift": -110.7552716753112
+  }
+]

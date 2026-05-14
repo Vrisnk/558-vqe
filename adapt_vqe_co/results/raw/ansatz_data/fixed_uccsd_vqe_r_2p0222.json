@@ -1,0 +1,1267 @@
+{
+  "bond_length": 2.022222222222222,
+  "method": "fixed_uccsd_vqe",
+  "num_qubits": 12,
+  "num_parameters": 85,
+  "final_parameters": [
+    -0.04715285549060624,
+    0.013068976627513296,
+    0.1857327835166193,
+    0.7907426583197591,
+    0.2631234358766067,
+    -0.4540469149046428,
+    -0.3379770354493892,
+    -0.4562129077395557,
+    0.005857508067323316,
+    0.05472972454313368,
+    0.0025179983645425503,
+    0.0013132426445561492,
+    -0.016903875521607978,
+    -0.01128720538037963,
+    -0.035672999179927424,
+    -0.004862088091279971,
+    -0.0028530573457258845,
+    0.0007725675312556786,
+    0.00020109031364225942,
+    -0.00376960127602221,
+    -0.0023943991207846507,
+    -0.012239522182383463,
+    -0.020326323026203217,
+    -0.005271538048950048,
+    -0.006473435516729547,
+    0.018386825926992093,
+    0.008784268469434331,
+    0.0043517839344062986,
+    -0.034768624776218775,
+    0.032232819659157724,
+    -0.019434326364985197,
+    0.02329282986815974,
+    -0.0008919482635312836,
+    -0.00017581832557331245,
+    -0.01587893717269894,
+    0.005071915120571018,
+    0.0002930844329797806,
+    -0.1190312491768064,
+    -0.04241122408823929,
+    -0.05627544039736913,
+    0.2100790368379208,
+    0.3890089099968064,
+    0.34366529306320776,
+    -0.015338319360810149,
+    -0.01340620739100147,
+    -0.12034237004714238,
+    -0.018971442482089592,
+    -0.24379846429556384,
+    -0.009575048340205247,
+    -0.029008434433878662,
+    0.002139234853758406,
+    0.006656513287423349,
+    0.006106281837214958,
+    0.0008261975621574677,
+    -0.022436596357961667,
+    0.04346486345517569,
+    0.014305321079817664,
+    0.01116100409817784,
+    -0.011798381088084398,
+    -0.049013416061309455,
+    0.0017896471708292536,
+    -0.10388134057639795,
+    -0.016286786611778074,
+    -0.015002543722738284,
+    0.011734956406096203,
+    0.00035634856945216656,
+    -0.002206646637596338,
+    -0.0238422809192907,
+    -0.0020429223258147614,
+    0.005702144845991946,
+    -0.012518812174307555,
+    -0.027112828027407127,
+    -0.03510264911484383,
+    -0.023650549213282288,
+    -0.01339398390375795,
+    -0.01503120114090997,
+    -0.018481996682834727,
+    -0.0011929966960849436,
+    -0.00933198981419172,
+    -0.00354706016917955,
+    0.0017423195026932028,
+    0.01737125600752556,
+    0.03255101055933347,
+    0.00047786429283885087,
+    0.02014295329169783
+  ],
+  "selected_operator_sequence": [
+    {
+      "selection_order": 1,
+      "operator_pool_index": 0,
+      "operator_label": "S(0)->(7)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        0
+      ],
+      "virtual_indices": [
+        7
+      ]
+    },
+    {
+      "selection_order": 2,
+      "operator_pool_index": 1,
+      "operator_label": "S(1)->(7)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        1
+      ],
+      "virtual_indices": [
+        7
+      ]
+    },
+    {
+      "selection_order": 3,
+      "operator_pool_index": 2,
+      "operator_label": "S(10)->(15)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        10
+      ],
+      "virtual_indices": [
+        15
+      ]
+    },
+    {
+      "selection_order": 4,
+      "operator_pool_index": 3,
+      "operator_label": "S(11)->(14)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        11
+      ],
+      "virtual_indices": [
+        14
+      ]
+    },
+    {
+      "selection_order": 5,
+      "operator_pool_index": 4,
+      "operator_label": "S(12)->(13)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        12
+      ],
+      "virtual_indices": [
+        13
+      ]
+    },
+    {
+      "selection_order": 6,
+      "operator_pool_index": 5,
+      "operator_label": "S(2)->(7)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        2
+      ],
+      "virtual_indices": [
+        7
+      ]
+    },
+    {
+      "selection_order": 7,
+      "operator_pool_index": 6,
+      "operator_label": "S(3)->(6)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        3
+      ],
+      "virtual_indices": [
+        6
+      ]
+    },
+    {
+      "selection_order": 8,
+      "operator_pool_index": 7,
+      "operator_label": "S(4)->(5)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        4
+      ],
+      "virtual_indices": [
+        5
+      ]
+    },
+    {
+      "selection_order": 9,
+      "operator_pool_index": 8,
+      "operator_label": "S(8)->(15)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        8
+      ],
+      "virtual_indices": [
+        15
+      ]
+    },
+    {
+      "selection_order": 10,
+      "operator_pool_index": 9,
+      "operator_label": "S(9)->(15)",
+      "excitation_type": "single",
+      "occupied_indices": [
+        9
+      ],
+      "virtual_indices": [
+        15
+      ]
+    },
+    {
+      "selection_order": 11,
+      "operator_pool_index": 10,
+      "operator_label": "D(0,10)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        10
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 12,
+      "operator_pool_index": 11,
+      "operator_label": "D(0,10)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        10
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 13,
+      "operator_pool_index": 12,
+      "operator_label": "D(0,10)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        10
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 14,
+      "operator_pool_index": 13,
+      "operator_label": "D(0,11)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        11
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 15,
+      "operator_pool_index": 14,
+      "operator_label": "D(0,11)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        11
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 16,
+      "operator_pool_index": 15,
+      "operator_label": "D(0,12)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        12
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 17,
+      "operator_pool_index": 16,
+      "operator_label": "D(0,12)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        12
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 18,
+      "operator_pool_index": 17,
+      "operator_label": "D(0,3)->(6,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        3
+      ],
+      "virtual_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "selection_order": 19,
+      "operator_pool_index": 18,
+      "operator_label": "D(0,4)->(5,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        4
+      ],
+      "virtual_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "selection_order": 20,
+      "operator_pool_index": 19,
+      "operator_label": "D(0,8)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        8
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 21,
+      "operator_pool_index": 20,
+      "operator_label": "D(0,8)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        8
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 22,
+      "operator_pool_index": 21,
+      "operator_label": "D(0,8)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        8
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 23,
+      "operator_pool_index": 22,
+      "operator_label": "D(0,9)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        9
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 24,
+      "operator_pool_index": 23,
+      "operator_label": "D(0,9)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        9
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 25,
+      "operator_pool_index": 24,
+      "operator_label": "D(0,9)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 26,
+      "operator_pool_index": 25,
+      "operator_label": "D(1,10)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        10
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 27,
+      "operator_pool_index": 26,
+      "operator_label": "D(1,10)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        10
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 28,
+      "operator_pool_index": 27,
+      "operator_label": "D(1,10)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        10
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 29,
+      "operator_pool_index": 28,
+      "operator_label": "D(1,11)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        11
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 30,
+      "operator_pool_index": 29,
+      "operator_label": "D(1,11)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        11
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 31,
+      "operator_pool_index": 30,
+      "operator_label": "D(1,12)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        12
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 32,
+      "operator_pool_index": 31,
+      "operator_label": "D(1,12)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        12
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 33,
+      "operator_pool_index": 32,
+      "operator_label": "D(1,3)->(6,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        3
+      ],
+      "virtual_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "selection_order": 34,
+      "operator_pool_index": 33,
+      "operator_label": "D(1,4)->(5,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        4
+      ],
+      "virtual_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "selection_order": 35,
+      "operator_pool_index": 34,
+      "operator_label": "D(1,8)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        8
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 36,
+      "operator_pool_index": 35,
+      "operator_label": "D(1,8)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        8
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 37,
+      "operator_pool_index": 36,
+      "operator_label": "D(1,8)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        8
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 38,
+      "operator_pool_index": 37,
+      "operator_label": "D(1,9)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        9
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 39,
+      "operator_pool_index": 38,
+      "operator_label": "D(1,9)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        9
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 40,
+      "operator_pool_index": 39,
+      "operator_label": "D(1,9)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 41,
+      "operator_pool_index": 40,
+      "operator_label": "D(10,11)->(14,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        10,
+        11
+      ],
+      "virtual_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "selection_order": 42,
+      "operator_pool_index": 41,
+      "operator_label": "D(10,12)->(13,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        10,
+        12
+      ],
+      "virtual_indices": [
+        13,
+        15
+      ]
+    },
+    {
+      "selection_order": 43,
+      "operator_pool_index": 42,
+      "operator_label": "D(11,12)->(13,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        11,
+        12
+      ],
+      "virtual_indices": [
+        13,
+        14
+      ]
+    },
+    {
+      "selection_order": 44,
+      "operator_pool_index": 43,
+      "operator_label": "D(2,10)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        10
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 45,
+      "operator_pool_index": 44,
+      "operator_label": "D(2,10)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        10
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 46,
+      "operator_pool_index": 45,
+      "operator_label": "D(2,10)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        10
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 47,
+      "operator_pool_index": 46,
+      "operator_label": "D(2,11)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        11
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 48,
+      "operator_pool_index": 47,
+      "operator_label": "D(2,11)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        11
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 49,
+      "operator_pool_index": 48,
+      "operator_label": "D(2,12)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        12
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 50,
+      "operator_pool_index": 49,
+      "operator_label": "D(2,12)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        12
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 51,
+      "operator_pool_index": 50,
+      "operator_label": "D(2,3)->(6,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        3
+      ],
+      "virtual_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "selection_order": 52,
+      "operator_pool_index": 51,
+      "operator_label": "D(2,4)->(5,7)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        4
+      ],
+      "virtual_indices": [
+        5,
+        7
+      ]
+    },
+    {
+      "selection_order": 53,
+      "operator_pool_index": 52,
+      "operator_label": "D(2,8)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        8
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 54,
+      "operator_pool_index": 53,
+      "operator_label": "D(2,8)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        8
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 55,
+      "operator_pool_index": 54,
+      "operator_label": "D(2,8)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        8
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 56,
+      "operator_pool_index": 55,
+      "operator_label": "D(2,9)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        9
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 57,
+      "operator_pool_index": 56,
+      "operator_label": "D(2,9)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        9
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 58,
+      "operator_pool_index": 57,
+      "operator_label": "D(2,9)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 59,
+      "operator_pool_index": 58,
+      "operator_label": "D(3,10)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        10
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 60,
+      "operator_pool_index": 59,
+      "operator_label": "D(3,10)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        10
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 61,
+      "operator_pool_index": 60,
+      "operator_label": "D(3,11)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        11
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 62,
+      "operator_pool_index": 61,
+      "operator_label": "D(3,11)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        11
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 63,
+      "operator_pool_index": 62,
+      "operator_label": "D(3,11)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        11
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 64,
+      "operator_pool_index": 63,
+      "operator_label": "D(3,12)->(5,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        12
+      ],
+      "virtual_indices": [
+        5,
+        14
+      ]
+    },
+    {
+      "selection_order": 65,
+      "operator_pool_index": 64,
+      "operator_label": "D(3,12)->(6,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        12
+      ],
+      "virtual_indices": [
+        6,
+        13
+      ]
+    },
+    {
+      "selection_order": 66,
+      "operator_pool_index": 65,
+      "operator_label": "D(3,4)->(5,6)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        4
+      ],
+      "virtual_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "selection_order": 67,
+      "operator_pool_index": 66,
+      "operator_label": "D(3,8)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        8
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 68,
+      "operator_pool_index": 67,
+      "operator_label": "D(3,8)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        8
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 69,
+      "operator_pool_index": 68,
+      "operator_label": "D(3,9)->(6,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        9
+      ],
+      "virtual_indices": [
+        6,
+        15
+      ]
+    },
+    {
+      "selection_order": 70,
+      "operator_pool_index": 69,
+      "operator_label": "D(3,9)->(7,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        3,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        14
+      ]
+    },
+    {
+      "selection_order": 71,
+      "operator_pool_index": 70,
+      "operator_label": "D(4,10)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        10
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 72,
+      "operator_pool_index": 71,
+      "operator_label": "D(4,10)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        10
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 73,
+      "operator_pool_index": 72,
+      "operator_label": "D(4,11)->(5,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        11
+      ],
+      "virtual_indices": [
+        5,
+        14
+      ]
+    },
+    {
+      "selection_order": 74,
+      "operator_pool_index": 73,
+      "operator_label": "D(4,11)->(6,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        11
+      ],
+      "virtual_indices": [
+        6,
+        13
+      ]
+    },
+    {
+      "selection_order": 75,
+      "operator_pool_index": 74,
+      "operator_label": "D(4,12)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        12
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ]
+    },
+    {
+      "selection_order": 76,
+      "operator_pool_index": 75,
+      "operator_label": "D(4,12)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        12
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "selection_order": 77,
+      "operator_pool_index": 76,
+      "operator_label": "D(4,12)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        12
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ]
+    },
+    {
+      "selection_order": 78,
+      "operator_pool_index": 77,
+      "operator_label": "D(4,8)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        8
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 79,
+      "operator_pool_index": 78,
+      "operator_label": "D(4,8)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        8
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 80,
+      "operator_pool_index": 79,
+      "operator_label": "D(4,9)->(5,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        9
+      ],
+      "virtual_indices": [
+        5,
+        15
+      ]
+    },
+    {
+      "selection_order": 81,
+      "operator_pool_index": 80,
+      "operator_label": "D(4,9)->(7,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        4,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        13
+      ]
+    },
+    {
+      "selection_order": 82,
+      "operator_pool_index": 81,
+      "operator_label": "D(8,11)->(14,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        8,
+        11
+      ],
+      "virtual_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "selection_order": 83,
+      "operator_pool_index": 82,
+      "operator_label": "D(8,12)->(13,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        8,
+        12
+      ],
+      "virtual_indices": [
+        13,
+        15
+      ]
+    },
+    {
+      "selection_order": 84,
+      "operator_pool_index": 83,
+      "operator_label": "D(9,11)->(14,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        9,
+        11
+      ],
+      "virtual_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "selection_order": 85,
+      "operator_pool_index": 84,
+      "operator_label": "D(9,12)->(13,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        9,
+        12
+      ],
+      "virtual_indices": [
+        13,
+        15
+      ]
+    }
+  ],
+  "circuit_depth": 7036,
+  "two_qubit_gate_count": 5076
+}

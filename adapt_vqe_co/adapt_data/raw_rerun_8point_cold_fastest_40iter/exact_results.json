@@ -1,0 +1,74 @@
+[
+  {
+    "bond_length": 0.8,
+    "method": "exact",
+    "raw_eigenvalue": -35.968448534190685,
+    "total_energy": -114.67950974128664,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 31.7506326552,
+    "energy_shift": -110.46169386229596
+  },
+  {
+    "bond_length": 1.0444,
+    "method": "exact",
+    "raw_eigenvalue": -33.03088193938981,
+    "total_energy": -119.89994552139409,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 24.320668445193412,
+    "energy_shift": -111.18973202719769
+  },
+  {
+    "bond_length": 1.2889,
+    "method": "exact",
+    "raw_eigenvalue": -30.772911312962663,
+    "total_energy": -122.24783886648851,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 19.707119345302196,
+    "energy_shift": -111.18204689882805
+  },
+  {
+    "bond_length": 1.5333,
+    "method": "exact",
+    "raw_eigenvalue": -29.104321552688493,
+    "total_energy": -123.55896085815017,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 16.565907600704364,
+    "energy_shift": -111.02054690616605
+  },
+  {
+    "bond_length": 1.7778,
+    "method": "exact",
+    "raw_eigenvalue": -27.862777875645897,
+    "total_energy": -124.4481951629813,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 14.287606099763753,
+    "energy_shift": -110.87302338709917
+  },
+  {
+    "bond_length": 2.2667,
+    "method": "exact",
+    "raw_eigenvalue": -26.21542680706941,
+    "total_energy": -125.78994469178548,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 11.205940849763977,
+    "energy_shift": -110.78045873448005
+  },
+  {
+    "bond_length": 2.7556,
+    "method": "exact",
+    "raw_eigenvalue": -25.200155001118002,
+    "total_energy": -126.33852220771266,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 9.21777693575265,
+    "energy_shift": -110.3561441423473
+  },
+  {
+    "bond_length": 3.0,
+    "method": "exact",
+    "raw_eigenvalue": -24.822191070221216,
+    "total_energy": -127.11062737081245,
+    "num_qubits": 12,
+    "nuclear_repulsion_energy": 8.46683537472,
+    "energy_shift": -110.75527167531123
+  }
+]

@@ -1,0 +1,7 @@
+metric,interpretation,adapt_better_points,vqe_better_points,ties,mean_delta_adapt_minus_vqe,median_delta_adapt_minus_vqe,max_delta_adapt_minus_vqe,min_delta_adapt_minus_vqe
+absolute_error_shared_exact,Lower is better,5,3,0,-0.0003073434921231997,-0.0007434693365415567,0.0096558396371336,-0.010889516023810296
+runtime_seconds,Lower is better,5,3,0,-363.62867021112106,-677.3996056644937,1630.7437705600023,-1683.0846179729997
+num_parameters,Lower is better,8,0,0,-60.5,-58.5,-45.0,-80.0
+circuit_depth,Lower is better,8,0,0,-5841.375,-5431.5,-4181.0,-8366.0
+two_qubit_gate_count,Lower is better,8,0,0,-4448.625,-3961.0,-3186.0,-6607.0
+optimizer_evals,Lower is better,3,5,0,590.25,872.5,4061.0,-2038.0

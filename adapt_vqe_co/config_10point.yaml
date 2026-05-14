@@ -1,0 +1,133 @@
+project:
+  name: adapt_vqe_co
+  description: Benchmark ADAPT-VQE vs fixed UCCSD VQE for CO ground-state energies.
+
+molecule:
+  atoms:
+    carbon: C
+    oxygen: O
+  charge: 0
+  spin: 0
+  basis: sto3g
+  units: Angstrom
+  geometry_template: "C 0.0 0.0 0.0; O 0.0 0.0 {r}"
+  bond_lengths:
+    start: 0.8
+    stop: 3.0
+    num_points: 10
+
+resource_reduction:
+  follow_sapova_2022: true
+  freeze_core: true
+  mapper: JordanWigner
+  use_z2_symmetry_tapering: true
+  use_pyscf_molecular_symmetry: true
+  pyscf_symmetry_subgroup: C2v
+  use_orbital_irrep_filter: true
+  exclude_hamiltonian_commuting_excitations: true
+  target_post_frozen_core_qubits_before_tapering: 16
+  target_tapered_qubits: 12
+  target_symmetry_reduced_singles: 10
+  target_symmetry_reduced_doubles: 75
+  target_symmetry_reduced_total_excitations: 85
+  validate_resource_counts: true
+
+active_space:
+  mode: frozen_core_sapova_style
+  explanation: >
+    For neutral CO in STO-3G, the full problem has 14 electrons in 10 spatial orbitals,
+    corresponding to 20 spin orbitals/qubits under Jordan-Wigner. Freeze the C and O
+    1s core orbitals, removing 4 electrons and 2 spatial orbitals. The active problem
+    should therefore contain 10 active electrons in 8 active spatial orbitals, i.e.
+    16 spin orbitals/qubits before symmetry tapering. Then apply Z2 symmetry tapering
+    to target a 12-qubit Hamiltonian, matching Sapova and Fedorov 2022.
+  active_electrons_after_freezing_core: 10
+  active_spatial_orbitals_after_freezing_core: 8
+
+exact_solver:
+  method: numpy_minimum_eigensolver
+
+optimizer:
+  name: SLSQP
+  maxiter: 75
+  ftol: 1.0e-7
+  max_runtime_minutes_per_bond: 30
+
+fixed_vqe:
+  ansatz: UCCSD
+  initial_point: zeros
+  inherit_previous_parameters: true
+  trotter_reps: 1
+  excitation_ordering: singles_then_doubles
+  include_initial_state: HartreeFock
+
+adapt_vqe:
+  mode: fermionic
+  operator_pool: symmetry_reduced_uccsd_singles_doubles
+  gradient_method: commutator_expectation
+  finite_difference_epsilon: 1.0e-5
+  convergence_metric: max_abs_gradient
+  gradient_threshold: 1.0e-2
+  max_adapt_iterations: 150
+  initial_parameters: zeros
+  reoptimize_all_parameters_each_iteration: true
+  gradient_progress_frequency: 10
+
+warm_start:
+  enabled: false
+  bond_scan_direction: increasing
+  inherit_previous_operator_sequence: true
+  inherit_previous_parameters: true
+  reoptimize_inherited_parameters: true
+  grow_if_gradient_above_threshold: true
+
+simulation:
+  backend: statevector
+  noiseless: true
+  seed: 123
+
+transpilation:
+  enabled: true
+  optimization_level: 3
+  basis_gates:
+    - cx
+    - rz
+    - sx
+    - x
+
+output:
+  save_raw_json: true
+  save_processed_csv: true
+  save_figures: true
+
+checkpointing:
+  enabled: true
+  reuse_prepared_points: true
+  reuse_completed_stage_results: true
+  require_prepared_points_cache: true
+  directory: results/raw/checkpoints_10point
+
+execution:
+  enabled_stages:
+    - exact
+    - fixed_uccsd_vqe
+  max_new_points_per_stage:
+    fixed_uccsd_vqe: 8
+
+progress:
+  optimizer_eval_print_frequency: 25
+  adapt_gradient_print_frequency: 10
+
+debug:
+  enabled: false
+  bond_lengths:
+    values: [1.128]
+  adapt_vqe:
+    max_adapt_iterations: 5
+  allow_resource_count_mismatch: true
+
+sapova_repro:
+  enabled: false
+  bond_length: 1.128
+  run_full_algorithms: false
+  max_adapt_iterations: 5

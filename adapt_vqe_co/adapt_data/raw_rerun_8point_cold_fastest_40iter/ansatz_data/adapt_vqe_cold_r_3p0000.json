@@ -1,0 +1,112 @@
+{
+  "bond_length": 3.0,
+  "method": "adapt_vqe_cold",
+  "num_qubits": 12,
+  "num_parameters": 4,
+  "final_parameters": [
+    -0.008480744220355637,
+    -0.1426834702441301,
+    -0.14413309362145543,
+    -0.7289161145091465
+  ],
+  "selected_operator_sequence": [
+    {
+      "bond_length": 3.0,
+      "method": "adapt_vqe_cold",
+      "adapt_iteration": 1,
+      "operator_pool_index": 19,
+      "operator_label": "D(0,8)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        0,
+        8
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ],
+      "gradient": -0.3433235558032739,
+      "abs_gradient": 0.3433235558032739,
+      "selected_rank_by_gradient": 1,
+      "energy_after_optimization": -126.86031715712451,
+      "absolute_error_after_optimization": 0.25031021368793915,
+      "num_parameters_after_selection": 1,
+      "is_inherited_from_previous_geometry": false,
+      "is_new_after_warm_start": true
+    },
+    {
+      "bond_length": 3.0,
+      "method": "adapt_vqe_cold",
+      "adapt_iteration": 2,
+      "operator_pool_index": 38,
+      "operator_label": "D(1,9)->(6,14)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        9
+      ],
+      "virtual_indices": [
+        6,
+        14
+      ],
+      "gradient": -0.26156540038468673,
+      "abs_gradient": 0.26156540038468673,
+      "selected_rank_by_gradient": 1,
+      "energy_after_optimization": -126.88050228677218,
+      "absolute_error_after_optimization": 0.23012508404026732,
+      "num_parameters_after_selection": 2,
+      "is_inherited_from_previous_geometry": false,
+      "is_new_after_warm_start": true
+    },
+    {
+      "bond_length": 3.0,
+      "method": "adapt_vqe_cold",
+      "adapt_iteration": 3,
+      "operator_pool_index": 39,
+      "operator_label": "D(1,9)->(7,15)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        1,
+        9
+      ],
+      "virtual_indices": [
+        7,
+        15
+      ],
+      "gradient": -0.24454432464851728,
+      "abs_gradient": 0.24454432464851728,
+      "selected_rank_by_gradient": 1,
+      "energy_after_optimization": -126.8982674780035,
+      "absolute_error_after_optimization": 0.21235989280894785,
+      "num_parameters_after_selection": 3,
+      "is_inherited_from_previous_geometry": false,
+      "is_new_after_warm_start": true
+    },
+    {
+      "bond_length": 3.0,
+      "method": "adapt_vqe_cold",
+      "adapt_iteration": 4,
+      "operator_pool_index": 43,
+      "operator_label": "D(2,10)->(5,13)",
+      "excitation_type": "double",
+      "occupied_indices": [
+        2,
+        10
+      ],
+      "virtual_indices": [
+        5,
+        13
+      ],
+      "gradient": -0.05550679891609038,
+      "abs_gradient": 0.05550679891609038,
+      "selected_rank_by_gradient": 1,
+      "energy_after_optimization": -126.92332923589491,
+      "absolute_error_after_optimization": 0.18729813491754044,
+      "num_parameters_after_selection": 4,
+      "is_inherited_from_previous_geometry": false,
+      "is_new_after_warm_start": true
+    }
+  ],
+  "circuit_depth": 508,
+  "two_qubit_gate_count": 410
+}

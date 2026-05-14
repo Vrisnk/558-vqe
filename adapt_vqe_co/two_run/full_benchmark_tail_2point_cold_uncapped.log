@@ -1,0 +1,344 @@
+Logging cold ADAPT run to /mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/full_benchmark_tail_2point_cold_uncapped.log
+Prepared-points cache exists but could not be loaded; rebuilding from scratch. cache=/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw/checkpoints_tail_2point_cold_uncapped/prepared_points.pkl error=RecursionError: maximum recursion depth exceeded
+Prepared-points cache exists but could not be loaded; rebuilding from scratch. cache=/mnt/c/Users/vrish/OneDrive/Desktop/558-vqe/adapt_vqe_co/results/raw/checkpoints_8point_cold_fastest_40iter_rerun/prepared_points.pkl error=RecursionError: maximum recursion depth exceeded
+Preparing CO problems:   0%|          | 0/2 [00:00<?, ?it/s][r=2.7556 A] qubits 16 -> 12 | group=C2v | z2=4 | sector=[-1, 1, 1, -1] | hf_tapered=[1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0] | pool S/D/T = 10/75/85
+Preparing CO problems:  50%|#####     | 1/2 [02:50<02:50, 170.07s/it][r=3.0000 A] qubits 16 -> 12 | group=C2v | z2=4 | sector=[-1, 1, 1, -1] | hf_tapered=[1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0] | pool S/D/T = 10/75/85
+Preparing CO problems: 100%|##########| 2/2 [05:38<00:00, 168.99s/it]Preparing CO problems: 100%|##########| 2/2 [05:38<00:00, 169.15s/it]
+[adapt-cold 1/2] starting r=2.7556 A
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 10 | best_abs=0.000008 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 20 | best_abs=0.104247 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 30 | best_abs=0.104247 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 40 | best_abs=0.193160 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 50 | best_abs=0.435025 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 60 | best_abs=0.435025 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 70 | best_abs=0.498420 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A iter=1] gradients 80 | best_abs=0.498420 | elapsed=00:15
+[adapt_vqe_cold r=2.7556 A opt_iter=1] iter 1 | evals=3 | best_raw=-24.691757504875 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A opt_iter=1] iter 2 | evals=5 | best_raw=-24.695839969980 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A opt_iter=1] iter 3 | evals=7 | best_raw=-24.696365282851 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=1] iter 4 | evals=8 | best_raw=-24.696365282851 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 10 | best_abs=0.329988 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 20 | best_abs=0.329988 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 30 | best_abs=0.329988 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 40 | best_abs=0.329988 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 50 | best_abs=0.435025 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 60 | best_abs=0.435025 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 70 | best_abs=0.498420 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=2] gradients 80 | best_abs=0.498420 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A opt_iter=2] iter 1 | evals=4 | best_raw=-24.816315281586 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A opt_iter=2] iter 2 | evals=7 | best_raw=-24.822842625231 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=2] iter 3 | evals=10 | best_raw=-24.823138372006 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=2] iter 4 | evals=13 | best_raw=-24.823138861571 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=2] iter 5 | evals=15 | best_raw=-24.823138861571 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 10 | best_abs=0.288783 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 20 | best_abs=0.288783 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 30 | best_abs=0.288783 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 40 | best_abs=0.288783 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 50 | best_abs=0.435025 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 60 | best_abs=0.435025 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 70 | best_abs=0.435025 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A iter=3] gradients 80 | best_abs=0.435025 | elapsed=00:17
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 1 | evals=5 | best_raw=-24.860303068394 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 2 | evals=9 | best_raw=-24.882259248361 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 3 | evals=13 | best_raw=-24.884297948113 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 4 | evals=17 | best_raw=-24.884422794746 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 5 | evals=21 | best_raw=-24.884423338147 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=3] iter 6 | evals=24 | best_raw=-24.884423338147 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 10 | best_abs=0.131463 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 20 | best_abs=0.131463 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 30 | best_abs=0.131463 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 40 | best_abs=0.158481 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 50 | best_abs=0.158481 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 60 | best_abs=0.158481 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 70 | best_abs=0.158481 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A iter=4] gradients 80 | best_abs=0.158481 | elapsed=00:16
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 1 | evals=6 | best_raw=-24.889987514973 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 2 | evals=11 | best_raw=-24.892595901587 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 3 | evals=16 | best_raw=-24.892599698037 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 4 | evals=21 | best_raw=-24.892602665121 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=4] eval 25 | best_raw=-24.892602665122 | current_raw=-24.892602665122 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 5 | evals=26 | best_raw=-24.892602771054 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=4] iter 6 | evals=30 | best_raw=-24.892602771056 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 10 | best_abs=0.138577 | elapsed=00:00
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 20 | best_abs=0.138577 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 30 | best_abs=0.138577 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 40 | best_abs=0.138577 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 50 | best_abs=0.138577 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 60 | best_abs=0.138577 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 70 | best_abs=0.138577 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A iter=5] gradients 80 | best_abs=0.138577 | elapsed=00:16
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 1 | evals=7 | best_raw=-24.903549550315 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 2 | evals=13 | best_raw=-24.922685725148 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 3 | evals=19 | best_raw=-24.927538147236 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=5] eval 25 | best_raw=-24.930938450842 | current_raw=-24.930938450842 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 4 | evals=25 | best_raw=-24.930938450842 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 5 | evals=31 | best_raw=-24.931334739514 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 6 | evals=37 | best_raw=-24.931385867959 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 7 | evals=43 | best_raw=-24.931390485077 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 8 | evals=49 | best_raw=-24.931390681932 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=5] eval 50 | best_raw=-24.931390681932 | current_raw=-24.931390681932 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=5] iter 9 | evals=54 | best_raw=-24.931390681933 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 10 | best_abs=0.257202 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 20 | best_abs=0.257202 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 30 | best_abs=0.257202 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 40 | best_abs=0.257202 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 50 | best_abs=0.257202 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 60 | best_abs=0.257202 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 70 | best_abs=0.257202 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=6] gradients 80 | best_abs=0.257202 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 1 | evals=8 | best_raw=-24.965662820838 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 2 | evals=15 | best_raw=-24.994275018530 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 3 | evals=22 | best_raw=-25.002426715276 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=6] eval 25 | best_raw=-25.002426715621 | current_raw=-25.002426715621 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 4 | evals=29 | best_raw=-25.002735008184 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 5 | evals=36 | best_raw=-25.002747812005 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 6 | evals=43 | best_raw=-25.002749264902 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A opt_iter=6] iter 7 | evals=49 | best_raw=-25.002749264903 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 10 | best_abs=0.239657 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 20 | best_abs=0.239657 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 30 | best_abs=0.239657 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 40 | best_abs=0.239657 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 50 | best_abs=0.239657 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 60 | best_abs=0.239657 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=7] gradients 70 | best_abs=0.239657 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 1 | evals=9 | best_raw=-25.046216717951 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 2 | evals=17 | best_raw=-25.046216719687 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=7] eval 25 | best_raw=-25.068652369832 | current_raw=-25.068652369719 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 3 | evals=26 | best_raw=-25.068652369832 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 4 | evals=35 | best_raw=-25.070543406336 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 5 | evals=43 | best_raw=-25.070586673711 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A opt_iter=7] eval 50 | best_raw=-25.070586673759 | current_raw=-25.070586673739 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 6 | evals=51 | best_raw=-25.070592099784 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 7 | evals=59 | best_raw=-25.070592294100 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=7] iter 8 | evals=66 | best_raw=-25.070592294103 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 10 | best_abs=0.390059 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 20 | best_abs=0.390059 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 30 | best_abs=0.390059 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 40 | best_abs=0.390059 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 50 | best_abs=0.390059 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 60 | best_abs=0.390059 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A iter=8] gradients 70 | best_abs=0.390059 | elapsed=00:17
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 1 | evals=10 | best_raw=-25.148894757841 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 2 | evals=19 | best_raw=-25.154395135548 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=8] eval 25 | best_raw=-25.154395135551 | current_raw=-25.154395135551 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 3 | evals=28 | best_raw=-25.154444571934 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 4 | evals=37 | best_raw=-25.154444571995 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 5 | evals=47 | best_raw=-25.154448106476 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A opt_iter=8] eval 50 | best_raw=-25.154448106479 | current_raw=-25.154448106479 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 6 | evals=56 | best_raw=-25.154448324879 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=8] iter 7 | evals=64 | best_raw=-25.154448324882 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 10 | best_abs=0.039169 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 20 | best_abs=0.039169 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 30 | best_abs=0.039169 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 40 | best_abs=0.039169 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 50 | best_abs=0.039169 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 60 | best_abs=0.039169 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=9] gradients 70 | best_abs=0.039169 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=9] iter 1 | evals=11 | best_raw=-25.154515195145 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=9] iter 2 | evals=22 | best_raw=-25.154849638536 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=9] eval 25 | best_raw=-25.154849638536 | current_raw=-25.154849638526 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=9] iter 3 | evals=32 | best_raw=-25.154849638536 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 10 | best_abs=0.038630 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 20 | best_abs=0.038630 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 30 | best_abs=0.038630 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 40 | best_abs=0.038630 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 50 | best_abs=0.038630 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 60 | best_abs=0.038630 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=10] gradients 70 | best_abs=0.038630 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A opt_iter=10] iter 1 | evals=12 | best_raw=-25.154922270616 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A opt_iter=10] iter 2 | evals=24 | best_raw=-25.155242189066 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=10] eval 25 | best_raw=-25.155242189066 | current_raw=-25.155242189066 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=10] iter 3 | evals=35 | best_raw=-25.155242189066 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 10 | best_abs=0.021723 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 20 | best_abs=0.021723 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 30 | best_abs=0.021723 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 40 | best_abs=0.021723 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 50 | best_abs=0.021723 | elapsed=00:10
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 60 | best_abs=0.021723 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=11] gradients 70 | best_abs=0.021723 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A opt_iter=11] iter 1 | evals=13 | best_raw=-25.155542963286 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=11] eval 25 | best_raw=-25.155568342593 | current_raw=-25.155568342593 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=11] iter 2 | evals=25 | best_raw=-25.155568342593 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=11] iter 3 | evals=37 | best_raw=-25.155568342606 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A opt_iter=11] eval 50 | best_raw=-25.155569206726 | current_raw=-25.155568717557 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=11] iter 4 | evals=50 | best_raw=-25.155569206726 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=11] iter 5 | evals=62 | best_raw=-25.155569332236 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 10 | best_abs=0.009482 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 20 | best_abs=0.020417 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 30 | best_abs=0.020508 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 40 | best_abs=0.020508 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 50 | best_abs=0.020508 | elapsed=00:12
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 60 | best_abs=0.020508 | elapsed=00:14
+[adapt_vqe_cold r=2.7556 A iter=12] gradients 70 | best_abs=0.020508 | elapsed=00:16
+[adapt_vqe_cold r=2.7556 A opt_iter=12] iter 1 | evals=14 | best_raw=-25.155569332236 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=12] eval 25 | best_raw=-25.155672019585 | current_raw=-25.155672019576 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=12] iter 2 | evals=28 | best_raw=-25.155672037431 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=12] iter 3 | evals=41 | best_raw=-25.155672187546 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 10 | best_abs=0.009442 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 20 | best_abs=0.020383 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 30 | best_abs=0.020383 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 40 | best_abs=0.020383 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 50 | best_abs=0.020383 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 60 | best_abs=0.020383 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=13] gradients 70 | best_abs=0.020383 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=13] iter 1 | evals=15 | best_raw=-25.155672187546 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=13] eval 25 | best_raw=-25.155773122840 | current_raw=-25.155773122840 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=13] iter 2 | evals=30 | best_raw=-25.155773122840 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=13] iter 3 | evals=45 | best_raw=-25.155773248025 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 10 | best_abs=0.009490 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 20 | best_abs=0.010563 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 30 | best_abs=0.010563 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 40 | best_abs=0.010563 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 50 | best_abs=0.017605 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 60 | best_abs=0.017605 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=14] gradients 70 | best_abs=0.017605 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 1 | evals=16 | best_raw=-25.155921726992 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A opt_iter=14] eval 25 | best_raw=-25.155921726996 | current_raw=-25.155921726996 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 2 | evals=31 | best_raw=-25.155930364967 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 3 | evals=46 | best_raw=-25.155930901011 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=14] eval 50 | best_raw=-25.155938586291 | current_raw=-25.155938586291 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 4 | evals=62 | best_raw=-25.155939057341 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A opt_iter=14] eval 75 | best_raw=-25.155939057354 | current_raw=-25.155939057354 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 5 | evals=77 | best_raw=-25.155939402559 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A opt_iter=14] iter 6 | evals=91 | best_raw=-25.155939402560 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 10 | best_abs=0.007466 | elapsed=00:01
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 20 | best_abs=0.010054 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 30 | best_abs=0.010054 | elapsed=00:05
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 40 | best_abs=0.010054 | elapsed=00:07
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 50 | best_abs=0.010054 | elapsed=00:09
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 60 | best_abs=0.010054 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=15] gradients 70 | best_abs=0.010054 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A opt_iter=15] iter 1 | evals=17 | best_raw=-25.155988349422 | elapsed=00:03
+[adapt_vqe_cold r=2.7556 A opt_iter=15] eval 25 | best_raw=-25.155988349423 | current_raw=-25.155988349422 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A opt_iter=15] iter 2 | evals=33 | best_raw=-25.155988349430 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A opt_iter=15] eval 50 | best_raw=-25.155988670822 | current_raw=-25.155988640720 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A opt_iter=15] iter 3 | evals=50 | best_raw=-25.155988670822 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A opt_iter=15] iter 4 | evals=66 | best_raw=-25.155988800109 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 10 | best_abs=0.009997 | elapsed=00:02
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 20 | best_abs=0.009997 | elapsed=00:04
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 30 | best_abs=0.009997 | elapsed=00:06
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 40 | best_abs=0.009997 | elapsed=00:08
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 50 | best_abs=0.009997 | elapsed=00:11
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 60 | best_abs=0.009997 | elapsed=00:13
+[adapt_vqe_cold r=2.7556 A iter=16] gradients 70 | best_abs=0.009997 | elapsed=00:15
+[adapt-cold 1/2] finished r=2.7556 A | iterations=15 | evals=685 | runtime=05:36
+[adapt-cold 2/2] starting r=3.0000 A
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 10 | best_abs=0.000000 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 20 | best_abs=0.343324 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 30 | best_abs=0.343324 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 40 | best_abs=0.343324 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 50 | best_abs=0.343324 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 60 | best_abs=0.343324 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 70 | best_abs=0.343324 | elapsed=00:12
+[adapt_vqe_cold r=3.0000 A iter=1] gradients 80 | best_abs=0.343324 | elapsed=00:14
+[adapt_vqe_cold r=3.0000 A opt_iter=1] iter 1 | evals=3 | best_raw=-24.552761974744 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A opt_iter=1] iter 2 | evals=6 | best_raw=-24.571880856543 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=1] iter 3 | evals=7 | best_raw=-24.571880856543 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 10 | best_abs=0.002298 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 20 | best_abs=0.006800 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 30 | best_abs=0.006800 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 40 | best_abs=0.261565 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 50 | best_abs=0.261565 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 60 | best_abs=0.261565 | elapsed=00:12
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 70 | best_abs=0.261565 | elapsed=00:15
+[adapt_vqe_cold r=3.0000 A iter=2] gradients 80 | best_abs=0.261565 | elapsed=00:17
+[adapt_vqe_cold r=3.0000 A opt_iter=2] iter 1 | evals=4 | best_raw=-24.581905747921 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A opt_iter=2] iter 2 | evals=7 | best_raw=-24.592065772161 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=2] iter 3 | evals=10 | best_raw=-24.592065986250 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=2] iter 4 | evals=12 | best_raw=-24.592065986251 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 10 | best_abs=0.002091 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 20 | best_abs=0.006799 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 30 | best_abs=0.006799 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 40 | best_abs=0.244544 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 50 | best_abs=0.244544 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 60 | best_abs=0.244544 | elapsed=00:11
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 70 | best_abs=0.244544 | elapsed=00:14
+[adapt_vqe_cold r=3.0000 A iter=3] gradients 80 | best_abs=0.244544 | elapsed=00:18
+[adapt_vqe_cold r=3.0000 A opt_iter=3] iter 1 | evals=5 | best_raw=-24.600900283402 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=3] iter 2 | evals=9 | best_raw=-24.609800601970 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=3] iter 3 | evals=13 | best_raw=-24.609815235096 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=3] iter 4 | evals=17 | best_raw=-24.609831179063 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=3] iter 5 | evals=20 | best_raw=-24.609831179063 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 10 | best_abs=0.002190 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 20 | best_abs=0.006797 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 30 | best_abs=0.006797 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 40 | best_abs=0.006797 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 50 | best_abs=0.055519 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 60 | best_abs=0.055519 | elapsed=00:11
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 70 | best_abs=0.055519 | elapsed=00:13
+[adapt_vqe_cold r=3.0000 A iter=4] gradients 80 | best_abs=0.055519 | elapsed=00:15
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 1 | evals=6 | best_raw=-24.612825600482 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 2 | evals=11 | best_raw=-24.629035561366 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 3 | evals=16 | best_raw=-24.629035561366 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 4 | evals=22 | best_raw=-24.634891630234 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A opt_iter=4] eval 25 | best_raw=-24.634891630265 | current_raw=-24.634891630233 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 5 | evals=27 | best_raw=-24.634892935163 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=4] iter 6 | evals=31 | best_raw=-24.634892935164 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 10 | best_abs=0.002675 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 20 | best_abs=0.002675 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 30 | best_abs=0.003556 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 40 | best_abs=0.003556 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 50 | best_abs=0.003556 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 60 | best_abs=0.003556 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 70 | best_abs=0.035942 | elapsed=00:12
+[adapt_vqe_cold r=3.0000 A iter=5] gradients 80 | best_abs=0.035949 | elapsed=00:15
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 1 | evals=7 | best_raw=-24.636153907650 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 2 | evals=13 | best_raw=-24.643471968229 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 3 | evals=19 | best_raw=-24.643471968236 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A opt_iter=5] eval 25 | best_raw=-24.650495713958 | current_raw=-24.650495713662 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 4 | evals=26 | best_raw=-24.650673965781 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 5 | evals=32 | best_raw=-24.650686514371 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 6 | evals=38 | best_raw=-24.650688266909 | elapsed=00:06
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 7 | evals=45 | best_raw=-24.650692455812 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A opt_iter=5] eval 50 | best_raw=-24.650692455819 | current_raw=-24.650692455813 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 8 | evals=51 | best_raw=-24.650692839009 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A opt_iter=5] iter 9 | evals=56 | best_raw=-24.650692839012 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 10 | best_abs=0.023421 | elapsed=00:00
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 20 | best_abs=0.023421 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 30 | best_abs=0.023421 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 40 | best_abs=0.023421 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 50 | best_abs=0.023421 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 60 | best_abs=0.023421 | elapsed=00:12
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 70 | best_abs=0.023421 | elapsed=00:14
+[adapt_vqe_cold r=3.0000 A iter=6] gradients 80 | best_abs=0.023421 | elapsed=00:16
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 1 | evals=8 | best_raw=-24.651115017988 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 2 | evals=15 | best_raw=-24.651293376599 | elapsed=00:02
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 3 | evals=22 | best_raw=-24.651294236698 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A opt_iter=6] eval 25 | best_raw=-24.651297329219 | current_raw=-24.651297329218 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 4 | evals=30 | best_raw=-24.651306348270 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 5 | evals=37 | best_raw=-24.651330517032 | elapsed=00:06
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 6 | evals=44 | best_raw=-24.651332972166 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A opt_iter=6] eval 50 | best_raw=-24.651332972179 | current_raw=-24.651332972166 | elapsed=00:07
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 7 | evals=51 | best_raw=-24.651333356403 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 8 | evals=58 | best_raw=-24.651333577600 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 9 | evals=65 | best_raw=-24.651334199186 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A opt_iter=6] iter 10 | evals=71 | best_raw=-24.651334199187 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 10 | best_abs=0.025198 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 20 | best_abs=0.025198 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 30 | best_abs=0.025198 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 40 | best_abs=0.025198 | elapsed=00:06
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 50 | best_abs=0.025198 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 60 | best_abs=0.025198 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=7] gradients 70 | best_abs=0.025198 | elapsed=00:13
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 1 | evals=9 | best_raw=-24.651822457969 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 2 | evals=17 | best_raw=-24.652029959304 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A opt_iter=7] eval 25 | best_raw=-24.652036051294 | current_raw=-24.652036051294 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 3 | evals=25 | best_raw=-24.652036051294 | elapsed=00:04
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 4 | evals=33 | best_raw=-24.652056948195 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 5 | evals=41 | best_raw=-24.652086843108 | elapsed=00:06
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 6 | evals=49 | best_raw=-24.652088127295 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A opt_iter=7] eval 50 | best_raw=-24.652088127298 | current_raw=-24.652088127298 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 7 | evals=57 | best_raw=-24.652088795489 | elapsed=00:09
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 8 | evals=65 | best_raw=-24.652089417223 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 9 | evals=73 | best_raw=-24.652089854860 | elapsed=00:11
+[adapt_vqe_cold r=3.0000 A opt_iter=7] eval 75 | best_raw=-24.652089854861 | current_raw=-24.652089854861 | elapsed=00:11
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 10 | evals=81 | best_raw=-24.652090138518 | elapsed=00:12
+[adapt_vqe_cold r=3.0000 A opt_iter=7] iter 11 | evals=89 | best_raw=-24.652090223410 | elapsed=00:13
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 10 | best_abs=0.003153 | elapsed=00:01
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 20 | best_abs=0.004966 | elapsed=00:03
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 30 | best_abs=0.004966 | elapsed=00:05
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 40 | best_abs=0.004966 | elapsed=00:06
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 50 | best_abs=0.004966 | elapsed=00:08
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 60 | best_abs=0.004966 | elapsed=00:10
+[adapt_vqe_cold r=3.0000 A iter=8] gradients 70 | best_abs=0.004966 | elapsed=00:12
+[adapt-cold 2/2] finished r=3.0000 A | iterations=7 | evals=286 | runtime=02:47

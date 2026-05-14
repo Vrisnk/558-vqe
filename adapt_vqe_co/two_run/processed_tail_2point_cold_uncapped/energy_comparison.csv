@@ -1,0 +1,5 @@
+bond_length,method,total_energy,raw_eigenvalue,exact_total_energy,absolute_error,chemical_accuracy_met,num_qubits,num_parameters,num_selected_singles,num_selected_doubles,circuit_depth,two_qubit_gate_count,optimizer_evals,adapt_iterations,runtime_seconds
+2.7556,adapt_vqe_cold,-126.29435600670206,-25.155988800107558,-126.33852220771465,0.044166201012586725,False,12,15,7,8,715,515,685,15,335.780421716001
+2.7556,exact,-126.33852220771465,-25.20015500112014,-126.33852220771465,0.0,True,12,0,0,0,0,0,0,0,0.0
+3.0,adapt_vqe_cold,-126.94052652400104,-24.65209022340984,-127.11062737081232,0.17010084681128035,False,12,7,2,5,633,502,286,7,167.0857638420057
+3.0,exact,-127.11062737081232,-24.822191070221113,-127.11062737081232,0.0,True,12,0,0,0,0,0,0,0,0.0
